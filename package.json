@@ -1,0 +1,9 @@
+{
+  "name": "infra-terraform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Terraform modules for acme-bank infrastructure",
+  "dependencies": {
+    "lodash": "4.17.15"
+  }
+}
